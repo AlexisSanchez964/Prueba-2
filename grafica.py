@@ -2,7 +2,7 @@ import flet as ft
 
 
 def main(page: ft.Page):
-    page.title = "Compilador y generador de código TACxd"
+    page.title = "Compilador y generador de código TAC"
     page.padding = 10
     page.theme_mode = ft.ThemeMode.LIGHT
 
